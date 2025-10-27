@@ -21,7 +21,7 @@ Con esto, el entorno quedó operativo para iniciar el desarrollo.
    Descargar WordPress desde la página oficial y colocar la carpeta en el directorio `htdocs` de XAMPP.
 
 2. **Inicio del instalador**  
-   Acceder desde el navegador a [http://localhost/ingWeb/tia](http://localhost/ingWeb/tia) para iniciar el asistente de instalación.
+   Acceder desde el navegador a [http://localhost/ingWeb/tia](http://localhost/ingWeb/megasantiago) para iniciar el asistente de instalación.
 
 3. **Datos de configuración**  
    - **Nombre del sitio:** “Almacenes Tía”  
@@ -30,6 +30,9 @@ Con esto, el entorno quedó operativo para iniciar el desarrollo.
    - **Correo electrónico:** ajromero12@utpl.edu.ec  
 
    Una vez enlazado con la base `basePrueba`, el sistema creó automáticamente las tablas (`wp_users`, `wp_posts`, `wp_options`, etc.) y notificó la instalación exitosa.
+![Imagen de WhatsApp 2025-10-22 a las 11 07 54_83b6d25c](https://github.com/user-attachments/assets/8f8abd7b-1fe5-425f-a90e-ce0f4d397120)
+
+
 
 ---
 
@@ -41,6 +44,7 @@ Con la instalación completada, se ingresó al panel administrativo **wp-admin**
 - Instalar y configurar plugins.  
 - Cambiar el tema y personalizar el diseño.  
 
+![Imagen de WhatsApp 2025-10-22 a las 11 10 04_54dbde04](https://github.com/user-attachments/assets/c0531265-716c-4e41-8bd1-81b5ef63ad91)
 ---
 
 ## Verificación del sitio público
